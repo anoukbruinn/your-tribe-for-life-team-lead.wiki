@@ -14,3 +14,6 @@ Ik heb hun geholpen met het voorbereiden van het project. Hiermee bedoel ik, Agi
 
 De debriefing die hun a.d.h.v. mijn uitleg hebben gemaakt is te vinden in de wiki van Seijno. [Wiki Seijno](https://github.com/Seijno/the-client-briefing-debriefing) 
 
+## Maandag 2/10/2023
+
+Vandaag kregen de eerstejaars een opdracht om een css-layout te maken. Ik heb de eerstejaars geholpen met het voorbereiden van het coderen. Ik heb ze laten kijken naar hoe ik het heb gedaan en hun eerst laten schetsen. Hierbij heb ik vooral Zoe geholpen. In haar wiki heeft, ze al haar schetsen gezet. [Wiki Zoë](https://github.com/zoepje/layout-in-css/wiki).   
