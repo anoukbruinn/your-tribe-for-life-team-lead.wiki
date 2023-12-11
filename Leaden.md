@@ -1,5 +1,7 @@
 
-## 11/9/2023
+## Maandag 11/9/2023
+
+Op maandag gingen de eerste jaars een squad-page maken. Hiervoor heb ik ze instructies gegeven om eerst een Teamcanvas aan te maken en hierna pas de schetsen. 
 
 ### Teamcanvas
 
