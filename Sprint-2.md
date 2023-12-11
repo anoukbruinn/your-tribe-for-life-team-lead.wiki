@@ -10,5 +10,7 @@ De focus van deze sprint ligt op het maken van een opdracht voor een opdrachtgev
 
 Vandaag kregen de eerstejaars uitleg over de 2e sprint. De 2e sprint gaan ze een website maken voor een klant. Het groepje dat ik begeleidde vandaag hebben gekozen voor de opdrachtgever De Hallen. 
 
-Ik heb hun geholpen met het voorbereiden van het project. Hiermee bedoel ik, Agile projectmethodiek en helpen met het maken van vragen voor de briefing.  
+Ik heb hun geholpen met het voorbereiden van het project. Hiermee bedoel ik, Agile projectmethodiek, helpen met het maken van vragen voor de briefing en helpen met het voorbereiden van het schrijven van een debriefing. 
+
+De debriefing die hun a.d.h.v. mijn uitleg hebben gemaakt is te vinden in de wiki van Seijno. [Wiki Seijno](https://github.com/Seijno/the-client-briefing-debriefing) 
 
