@@ -17,3 +17,7 @@ De debriefing die hun a.d.h.v. mijn uitleg hebben gemaakt is te vinden in de wik
 ## Maandag 2/10/2023
 
 Vandaag kregen de eerstejaars een opdracht om een css-layout te maken. Ik heb de eerstejaars geholpen met het voorbereiden van het coderen. Ik heb ze laten kijken naar hoe ik het heb gedaan en hun eerst laten schetsen. Hierbij heb ik vooral Zoe geholpen. In haar wiki heeft, ze al haar schetsen gezet. [Wiki Zoë](https://github.com/zoepje/layout-in-css/wiki).   
+
+## Maandag 9/10/2023 
+
+Vandaag moesten de leerlingen afspraken maken over hun code. Hier heb ik niet superveel kunnen helpen, behalve dat ik hun tips heb gegeven over het plaatsen van comments. Dit heb ik hun geleerd omdat zo mensen door kunnen gaan met jou code en a.d.h.v. jou comments precies weten wat voor code het is. 
