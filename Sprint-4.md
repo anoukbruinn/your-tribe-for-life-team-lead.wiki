@@ -10,3 +10,7 @@ De focus van deze sprint ligt op het toepassen van een huisstijl en het maken va
 ## Maandag 13/11/2023 
 
 De leerlingen kregen vandaag uitleg over de nieuwe sprint. Deze sprint moeten ze een living styleguide maken voor de opdrachtgever. 
+
+## Maandag 20/11/2023
+
+Vandaag kregen de leerlingen een les over Workshop Typografie en leesbaarheid over fonts, regellengte en toegankelijkheid. Dit moesten ze toepassen in hun website. Ik heb voorbeelden van mezelf laten zien. A.d.h.v. de uitleg die ik 
