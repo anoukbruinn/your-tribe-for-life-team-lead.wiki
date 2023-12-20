@@ -21,3 +21,10 @@ Deze issues zijn hier te zien.
 <img width="600" alt="Scherm­afbeelding 2023-12-20 om 13 46 06" src="https://github.com/anoukbruinn/your-tribe-for-life-team-lead/assets/112856687/bc1ad7c2-6dcf-4199-9b63-dbef52304889">
 
 Een issue over code maak ik meestal in de code zelf, zodat je hier gelijk het gedeelte kunt zien wat ik bedoel.
+
+
+***
+
+### Voorbeeld van een issue over code
+<img width="1672" alt="Scherm­afbeelding 2023-12-20 om 14 02 25" src="https://github.com/anoukbruinn/your-tribe-for-life-team-lead/assets/112856687/30692f79-748b-40ed-8030-f59cb375c044">
+
