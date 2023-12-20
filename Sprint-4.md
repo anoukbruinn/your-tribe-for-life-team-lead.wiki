@@ -14,3 +14,7 @@ De leerlingen kregen vandaag uitleg over de nieuwe sprint. Deze sprint moeten ze
 ## Maandag 20/11/2023
 
 Vandaag kregen de leerlingen een les over Workshop Typografie en leesbaarheid over fonts, regellengte en toegankelijkheid. Dit moesten ze toepassen in hun website. Ik heb voorbeelden van mezelf laten zien. A.d.h.v. de uitleg die ik 
+
+## Maandag 27/11/2023
+
+Workshop Atomic design over atomen, organismen en moleculen gebruiken in Web Design. Dit is wat er op de planning stond voor de eerste jaars vandaag. Wij hebben deze les vorig jaar ook al gehad, ik kon dus voorbeelden laten zien en als ze het niet snapten kon ik dit uitleggen. Ze hadden hier alleen niet zo heel veel uitleg voor nodig. Alles was duidelijk voor ze had ik gehoord. 
