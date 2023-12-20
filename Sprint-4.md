@@ -13,7 +13,7 @@ De leerlingen kregen vandaag uitleg over de nieuwe sprint. Deze sprint moeten ze
 
 ## Maandag 20/11/2023
 
-Vandaag kregen de leerlingen een les over Workshop Typografie en leesbaarheid over fonts, regellengte en toegankelijkheid. Dit moesten ze toepassen in hun website. Ik heb voorbeelden van mezelf laten zien. A.d.h.v. de uitleg die ik 
+Vandaag kregen de leerlingen een les over Workshop Typografie en leesbaarheid over fonts, regellengte en toegankelijkheid. Dit moesten ze toepassen in hun website. Ik heb voorbeelden van mezelf laten zien. A.d.h.v. de uitleg die is gegeven.
 
 ## Maandag 27/11/2023
 
