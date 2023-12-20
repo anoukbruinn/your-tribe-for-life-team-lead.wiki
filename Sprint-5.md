@@ -11,3 +11,13 @@ Vandaag hebben ze uitleg gekregen over een nieuwe sprint. Deze sprint gaan ze zi
 ## Maandag 11/12/2023
 
 Vandaag heb ik vooral issues ingeschoten over de deeltaak van UI events. Ik heb met een groepje van 3 leerlingen uit de eerste gezeten om gezamelijk te kijken naar hun code. 
+
+Deze issues zijn hier te zien. 
+
+<img width="600" alt="Scherm­afbeelding 2023-12-20 om 13 44 34" src="https://github.com/anoukbruinn/your-tribe-for-life-team-lead/assets/112856687/5c4e6a7f-365c-4b8e-a02e-74411ac3a04f">
+
+<img width="600" alt="Scherm­afbeelding 2023-12-20 om 13 45 18" src="https://github.com/anoukbruinn/your-tribe-for-life-team-lead/assets/112856687/eb5d6fde-170b-49e9-b3c6-de46392fe85c">
+
+<img width="600" alt="Scherm­afbeelding 2023-12-20 om 13 46 06" src="https://github.com/anoukbruinn/your-tribe-for-life-team-lead/assets/112856687/bc1ad7c2-6dcf-4199-9b63-dbef52304889">
+
+Een issue over code maak ik meestal in de code zelf, zodat je hier gelijk het gedeelte kunt zien wat ik bedoel.
